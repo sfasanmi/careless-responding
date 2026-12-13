@@ -1,0 +1,111 @@
+{
+ "full": {
+  "n": 39764,
+  "alpha": {
+   "Depression": 0.9560641962223575,
+   "Anxiety": 0.9163067091471883,
+   "Stress": 0.928394018671876
+  },
+  "mean_inter_r": 0.7373434410123827
+ },
+ "Fastest 5% (timing)": {
+  "n_removed": 1989,
+  "alpha": {
+   "Depression": 0.9536838139996662,
+   "Anxiety": 0.9101896730439334,
+   "Stress": 0.924226768846485
+  },
+  "mean_inter_r": 0.7255296666848944,
+  "random_alpha_mean": {
+   "Depression": 0.9560635953183997,
+   "Anxiety": 0.9163248248248875,
+   "Stress": 0.9284117999225375
+  },
+  "random_alpha_sd": {
+   "Depression": 7.024261671818777e-05,
+   "Anxiety": 0.00014053992470142051,
+   "Stress": 0.00010789483301951144
+  },
+  "alpha_flagged_group": {
+   "Depression": 0.9792664070055774,
+   "Anxiety": 0.9625040695641208,
+   "Stress": 0.9660240788681327
+  }
+ },
+ "Model-flagged top 5% (no timing)": {
+  "n_removed": 1989,
+  "alpha": {
+   "Depression": 0.950555012758541,
+   "Anxiety": 0.9016882696942455,
+   "Stress": 0.9182293036863061
+  },
+  "mean_inter_r": 0.7028173052834236,
+  "random_alpha_mean": {
+   "Depression": 0.9560512949255595,
+   "Anxiety": 0.9163163576674769,
+   "Stress": 0.9283911393091298
+  },
+  "random_alpha_sd": {
+   "Depression": 6.859030460226034e-05,
+   "Anxiety": 0.00013152997823651314,
+   "Stress": 0.00012427982805050035
+  },
+  "alpha_flagged_group": {
+   "Depression": 0.9938152727409555,
+   "Anxiety": 0.9774854382532818,
+   "Stress": 0.9858699482313054
+  }
+ },
+ "Fake-word endorsers": {
+  "n_removed": 5191,
+  "alpha": {
+   "Depression": 0.9552105322368588,
+   "Anxiety": 0.9137092520696314,
+   "Stress": 0.9271845785424003
+  },
+  "mean_inter_r": 0.7384998900184595,
+  "random_alpha_mean": {
+   "Depression": 0.9560520520962749,
+   "Anxiety": 0.9162907762050639,
+   "Stress": 0.9284084481684408
+  },
+  "random_alpha_sd": {
+   "Depression": 0.00013709189147794292,
+   "Anxiety": 0.000234987359341853,
+   "Stress": 0.00020946766642814077
+  },
+  "alpha_flagged_group": {
+   "Depression": 0.9609938371194116,
+   "Anxiety": 0.929883351640564,
+   "Stress": 0.9355937465957195
+  }
+ },
+ "Fast or fake-word": {
+  "n_removed": 6672,
+  "alpha": {
+   "Depression": 0.9530445841382125,
+   "Anxiety": 0.9084055623066472,
+   "Stress": 0.9234181416942743
+  },
+  "mean_inter_r": 0.7284918354020095,
+  "random_alpha_mean": {
+   "Depression": 0.9560766604991352,
+   "Anxiety": 0.9163178160346205,
+   "Stress": 0.9284239844894554
+  },
+  "random_alpha_sd": {
+   "Depression": 0.00014997312683703203,
+   "Anxiety": 0.00030088780091323136,
+   "Stress": 0.00022271709675401516
+  },
+  "alpha_flagged_group": {
+   "Depression": 0.9669415287302329,
+   "Anxiety": 0.9407535260795092,
+   "Stress": 0.9459567148371959
+  }
+ },
+ "model_flag_overlap": {
+  "precision_vs_fast": 0.3453996983408748,
+  "fake_rate_in_flagged": 0.2709904474610357
+ }
+}

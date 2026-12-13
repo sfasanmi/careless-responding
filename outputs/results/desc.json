@@ -1,0 +1,547 @@
+{
+ "time": {
+  "median_spi": 4.814059523809524,
+  "cut5": 2.6196404761904764,
+  "p95": 13.570163095238087,
+  "median_test_min": 3.3698416666666664
+ },
+ "fake_by_decile": {
+  "1": 23.03,
+  "2": 16.88,
+  "3": 14.11,
+  "4": 13.38,
+  "5": 11.9,
+  "6": 11.14,
+  "7": 10.56,
+  "8": 9.88,
+  "9": 9.76,
+  "10": 9.91
+ },
+ "by_device": {
+  "fast": {
+   "Desktop": 6.51,
+   "Phone": 4.43
+  },
+  "fake": {
+   "Desktop": 17.47,
+   "Phone": 11.38
+  }
+ },
+ "device_share": {
+  "Phone": 72.6,
+  "Desktop": 27.4
+ },
+ "median_time_pos1": 11.288499999999999,
+ "median_time_pos42": 3.1885000000000003,
+ "median_time_pos_2_10": 4.258,
+ "median_time_pos_33_42": 3.1475,
+ "apriori": {
+  "n_frequent_itemsets": 9971,
+  "min_support": 0.004,
+  "n_rules_fast": 776,
+  "base_rate_fast": 0.05002011870033196,
+  "top_rules": [
+   {
+    "antecedent": [
+     "Age<20",
+     "LowVariability",
+     "Str_severe+"
+    ],
+    "support": 0.005608087717533447,
+    "confidence": 0.4607438016528925,
+    "lift": 9.211169697800713,
+    "count": 223
+   },
+   {
+    "antecedent": [
+     "Age<20",
+     "LowVariability",
+     "Dep_severe+"
+    ],
+    "support": 0.005633236092948395,
+    "confidence": 0.45161290322580644,
+    "lift": 9.028625180427836,
+    "count": 224
+   },
+   {
+    "antecedent": [
+     "NativeEnglish",
+     "LowVariability",
+     "Str_severe+"
+    ],
+    "support": 0.00460215270093552,
+    "confidence": 0.4441747572815534,
+    "lift": 8.879922095798738,
+    "count": 183
+   },
+   {
+    "antecedent": [
+     "NativeEnglish",
+     "LowVariability",
+     "Dep_severe+"
+    ],
+    "support": 0.0046775978271803645,
+    "confidence": 0.4439140811455847,
+    "lift": 8.874710670021633,
+    "count": 186
+   },
+   {
+    "antecedent": [
+     "Age<20",
+     "Longstring15+",
+     "Dep_severe+"
+    ],
+    "support": 0.006563725983301479,
+    "confidence": 0.44387755102040816,
+    "lift": 8.873980361375319,
+    "count": 261
+   },
+   {
+    "antecedent": [
+     "Age<20",
+     "Longstring15+",
+     "Str_severe+"
+    ],
+    "support": 0.0065385776078865305,
+    "confidence": 0.44368600682593856,
+    "lift": 8.870151018314036,
+    "count": 260
+   },
+   {
+    "antecedent": [
+     "NativeEnglish",
+     "Longstring15+",
+     "Str_severe+"
+    ],
+    "support": 0.0058344230962679815,
+    "confidence": 0.43364485981308415,
+    "lift": 8.669408851486917,
+    "count": 232
+   },
+   {
+    "antecedent": [
+     "Longstring15+",
+     "LowVariability",
+     "Str_severe+"
+    ],
+    "support": 0.00696609998994065,
+    "confidence": 0.4328125,
+    "lift": 8.652768350930115,
+    "count": 277
+   },
+   {
+    "antecedent": [
+     "Age<20",
+     "Longstring15+",
+     "Anx_severe+"
+    ],
+    "support": 0.006614022734131375,
+    "confidence": 0.4318555008210181,
+    "lift": 8.633636065684748,
+    "count": 263
+   },
+   {
+    "antecedent": [
+     "Age<20",
+     "LowVariability",
+     "Anx_severe+"
+    ],
+    "support": 0.005658384468363344,
+    "confidence": 0.43103448275862066,
+    "lift": 8.617222308905879,
+    "count": 225
+   },
+   {
+    "antecedent": [
+     "Longstring15+",
+     "LowVariability",
+     "Dep_severe+"
+    ],
+    "support": 0.007016396740770546,
+    "confidence": 0.4305555555555555,
+    "lift": 8.607647617451537,
+    "count": 279
+   },
+   {
+    "antecedent": [
+     "NativeEnglish",
+     "Longstring15+",
+     "Dep_severe+"
+    ],
+    "support": 0.005884719847097877,
+    "confidence": 0.4301470588235294,
+    "lift": 8.599480968858131,
+    "count": 234
+   }
+  ],
+  "top_rules_context": [
+   {
+    "antecedent": [
+     "Age<20",
+     "US",
+     "FromFrontPage"
+    ],
+    "support": 0.008550447641082386,
+    "confidence": 0.20383693045563547,
+    "lift": 4.075098895242779,
+    "count": 340
+   },
+   {
+    "antecedent": [
+     "Age<20",
+     "NativeEnglish",
+     "FromFrontPage"
+    ],
+    "support": 0.010185092043054018,
+    "confidence": 0.18259693417493236,
+    "lift": 3.6504698293273052,
+    "count": 405
+   },
+   {
+    "antecedent": [
+     "HighSchoolOrLess",
+     "US",
+     "FromFrontPage"
+    ],
+    "support": 0.009254602152700936,
+    "confidence": 0.18056918547595682,
+    "lift": 3.609931167051758,
+    "count": 368
+   },
+   {
+    "antecedent": [
+     "Phone",
+     "US",
+     "FromFrontPage"
+    ],
+    "support": 0.007745699627804044,
+    "confidence": 0.1714922048997773,
+    "lift": 3.4284645729686996,
+    "count": 308
+   },
+   {
+    "antecedent": [
+     "Female",
+     "US",
+     "FromFrontPage"
+    ],
+    "support": 0.007997183381953526,
+    "confidence": 0.16545265348595212,
+    "lift": 3.3077221283134235,
+    "count": 318
+   },
+   {
+    "antecedent": [
+     "Phone",
+     "Age<20",
+     "US"
+    ],
+    "support": 0.009128860275626195,
+    "confidence": 0.16545123062898814,
+    "lift": 3.3076936826199517,
+    "count": 363
+   },
+   {
+    "antecedent": [
+     "NativeEnglish",
+     "HighSchoolOrLess",
+     "FromFrontPage"
+    ],
+    "support": 0.011216175435066894,
+    "confidence": 0.1602587136183974,
+    "lift": 3.203885112278509,
+    "count": 446
+   },
+   {
+    "antecedent": [
+     "NativeEnglish",
+     "US",
+     "FromFrontPage"
+    ],
+    "support": 0.009682124534755055,
+    "confidence": 0.1574642126789366,
+    "lift": 3.148017573134859,
+    "count": 385
+   },
+   {
+    "antecedent": [
+     "US",
+     "FromFrontPage"
+    ],
+    "support": 0.010486872548033398,
+    "confidence": 0.15664913598797897,
+    "lift": 3.131722595990948,
+    "count": 417
+   },
+   {
+    "antecedent": [
+     "Female",
+     "Age<20",
+     "US"
+    ],
+    "support": 0.010512020923448346,
+    "confidence": 0.1518343625136215,
+    "lift": 3.0354658577132456,
+    "count": 418
+   }
+  ],
+  "single_item_rules": [
+   {
+    "antecedent": [
+     "Longstring15+"
+    ],
+    "support": 0.015818328136002414,
+    "confidence": 0.2240826505165657,
+    "lift": 4.479850434962653,
+    "count": 629
+   },
+   {
+    "antecedent": [
+     "LowVariability"
+    ],
+    "support": 0.014988431747309124,
+    "confidence": 0.15031525851197983,
+    "lift": 3.0050959977226572,
+    "count": 596
+   },
+   {
+    "antecedent": [
+     "US"
+    ],
+    "support": 0.02077255809274721,
+    "confidence": 0.10068259385665529,
+    "lift": 2.0128419618481854,
+    "count": 826
+   },
+   {
+    "antecedent": [
+     "FakeWord"
+    ],
+    "support": 0.012775374710793683,
+    "confidence": 0.09786168368329802,
+    "lift": 1.95644645046891,
+    "count": 508
+   },
+   {
+    "antecedent": [
+     "NativeEnglish"
+    ],
+    "support": 0.032240217281963586,
+    "confidence": 0.08918260869565217,
+    "lift": 1.7829347673071456,
+    "count": 1282
+   },
+   {
+    "antecedent": [
+     "Age<20"
+    ],
+    "support": 0.028769741474700735,
+    "confidence": 0.08278457196613359,
+    "lift": 1.655025500081114,
+    "count": 1144
+   },
+   {
+    "antecedent": [
+     "Str_severe+"
+    ],
+    "support": 0.028870334976360528,
+    "confidence": 0.08016759776536314,
+    "lift": 1.6027070676429862,
+    "count": 1148
+   },
+   {
+    "antecedent": [
+     "Dep_severe+"
+    ],
+    "support": 0.03445327431847903,
+    "confidence": 0.06833599361532322,
+    "lift": 1.366170160945054,
+    "count": 1370
+   },
+   {
+    "antecedent": [
+     "HighSchoolOrLess"
+    ],
+    "support": 0.032541997786942965,
+    "confidence": 0.06766013071895426,
+    "lift": 1.3526583398232765,
+    "count": 1294
+   },
+   {
+    "antecedent": [
+     "Desktop"
+    ],
+    "support": 0.017855346544613217,
+    "confidence": 0.06505405900678028,
+    "lift": 1.300557869454807,
+    "count": 710
+   },
+   {
+    "antecedent": [
+     "Anx_severe+"
+    ],
+    "support": 0.03279348154109245,
+    "confidence": 0.06445872466633713,
+    "lift": 1.2886559716602461,
+    "count": 1304
+   },
+   {
+    "antecedent": [
+     "FromFrontPage"
+    ],
+    "support": 0.021325822351876068,
+    "confidence": 0.059865866572537944,
+    "lift": 1.1968357558523874,
+    "count": 848
+   },
+   {
+    "antecedent": [
+     "Male"
+    ],
+    "support": 0.013077155215773061,
+    "confidence": 0.055272108843537414,
+    "lift": 1.1049975545773865,
+    "count": 520
+   },
+   {
+    "antecedent": [
+     "FromGoogle"
+    ],
+    "support": 0.014510612614425109,
+    "confidence": 0.0521935775667119,
+    "lift": 1.0434516934955917,
+    "count": 577
+   },
+   {
+    "antecedent": [
+     "Female"
+    ],
+    "support": 0.036942963484558895,
+    "confidence": 0.04839241006720253,
+    "lift": 0.9674589210217402,
+    "count": 1469
+   },
+   {
+    "antecedent": [
+     "Phone"
+    ],
+    "support": 0.03216477215571874,
+    "confidence": 0.044332755632582314,
+    "lift": 0.8862984891774777,
+    "count": 1279
+   },
+   {
+    "antecedent": [
+     "Anx_normal"
+    ],
+    "support": 0.012473594205814304,
+    "confidence": 0.039714949155256626,
+    "lift": 0.793979506389957,
+    "count": 496
+   },
+   {
+    "antecedent": [
+     "Dep_normal"
+    ],
+    "support": 0.011191027059651946,
+    "confidence": 0.0352084816836775,
+    "lift": 0.7038864080793124,
+    "count": 445
+   },
+   {
+    "antecedent": [
+     "Str_normal"
+    ],
+    "support": 0.01448546423901016,
+    "confidence": 0.03445800430725054,
+    "lift": 0.6888828975734089,
+    "count": 576
+   },
+   {
+    "antecedent": [
+     "Age30+"
+    ],
+    "support": 0.00487878483049995,
+    "confidence": 0.03391608391608392,
+    "lift": 0.6780488490895731,
+    "count": 194
+   },
+   {
+    "antecedent": [
+     "SharedNetwork"
+    ],
+    "support": 0.006764912986621064,
+    "confidence": 0.03381946190595926,
+    "lift": 0.6761171861380412,
+    "count": 269
+   },
+   {
+    "antecedent": [
+     "Degree"
+    ],
+    "support": 0.01657277939845086,
+    "confidence": 0.03274696879348042,
+    "lift": 0.6546759512840399,
+    "count": 659
+   },
+   {
+    "antecedent": [
+     "Age20-29"
+    ],
+    "support": 0.016371592395131276,
+    "confidence": 0.03219903056682165,
+    "lift": 0.6437215944992941,
+    "count": 651
+   },
+   {
+    "antecedent": [
+     "NonNativeEnglish"
+    ],
+    "support": 0.017779901418368372,
+    "confidence": 0.0278467052660601,
+    "lift": 0.5567100996478702,
+    "count": 707
+   },
+   {
+    "antecedent": [
+     "Malaysia"
+    ],
+    "support": 0.014586057740669952,
+    "confidence": 0.026851851851851852,
+    "lift": 0.5368210342066551,
+    "count": 580
+   }
+  ]
+ },
+ "kmeans_silhouette": {
+  "2": 0.0815554804604792,
+  "3": 0.04363250562597218,
+  "4": 0.036299285548065316,
+  "5": 0.03606569998961207,
+  "6": 0.03677565176435519
+ },
+ "clusters": [
+  {
+   "cluster": 0,
+   "n": 15014,
+   "share": 0.3775777084800322,
+   "median_spi": 5.274940476190476,
+   "fast_pct": 4.229385906487279,
+   "fake_pct": 11.72239243372852,
+   "phone_pct": 78.41348075129879,
+   "longstring_mean": 8.06194218729186,
+   "late_vs_early": 0.47540484670389027
+  },
+  {
+   "cluster": 1,
+   "n": 24750,
+   "share": 0.6224222915199679,
+   "median_spi": 4.565702380952381,
+   "fast_pct": 5.47070707070707,
+   "fake_pct": 13.862626262626263,
+   "phone_pct": 68.99797979797981,
+   "longstring_mean": 6.186383838383838,
+   "late_vs_early": 0.7723543762547428
+  }
+ ]
+}
