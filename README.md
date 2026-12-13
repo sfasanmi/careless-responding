@@ -67,5 +67,5 @@ The cleaned data and per-respondent model scores (`clean_data.pkl`, `*.npy`) are
 
 ## Notes
 
-The paper used scikit-learn 1.9.1, XGBoost 3.4.1, imbalanced-learn 1.8.0 and SHAP 0.54.1, with random seed 42.
+The paper used scikit-learn 1.9.1, XGBoost 3.4.1, imbalanced-learn 0.14.2 and SHAP 0.54.1, with random seed 42.
 Small differences (third decimal) can come from other package versions.
